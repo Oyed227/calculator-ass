@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <section id="output" class="bg-blue-500 text-white text-center w-150 p-10 m-auto mt-3">
+    <div><input type="text" id="display" class="bg-white w-130 h-20 rounded-xl text-black text-4xl font-bold p-10">
+    <div class="pt-10 grid grid-cols-4 pl-10 gap-6">
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold hover:bg-gray-900" onclick="addInput(1)">1</button>
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold" onclick="addInput(2)">2</button>
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold" onclick="addInput(3)">3</button>
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold" onclick="addInput(4)">4</button>
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold" onclick="addInput(5)">5</button>
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold" onclick="addInput(6)">6</button>      
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold" onclick="addInput(7)">7</button>
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold" onclick="addInput(8)">8</button>
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold"  onclick="addInput(9)">9</button> 
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold"  onclick="addInput(0)">0</button>
+        <button class="bg-black text-white w-20 h-20 rounded-full text-4xl font-bold"  onclick="addInput(`00`)">00</button>
+        <button class="bg-gray-400 w-20 h-20 rounded-full text-4xl text-white font-bold"  onclick="addInput(`+`)">+</button> 
+        <button class="bg-gray-400 w-20 h-20 rounded-full text-4xl text-white font-bold"  onclick="addInput(`-`)">-</button>
+        <button class="bg-gray-400 w-20 h-20 rounded-full  text-4xl text-white font-bold"  onclick="addInput(`*`)">*</button>
+        <button class="bg-gray-400 w-20 h-20 rounded-full  text-4xl text-white font-bold"  onclick="addInput(`/`)">/</button>
+        <button class="bg-gray-400 w-20 h-20 rounded-full text-4xl text-white font-bold"  onclick="addInput(`.`)">.</button>
+        <button class="bg-black w-20 h-20 rounded-full text-4xl text-white font-bold"  onclick="deleteLastElement()">X</button>
+        <button class="bg-black w-20 h-20 rounded-full  text-4xl text-white font-bold">CE</button>
+        <button class="bg-black w-20 h-20 rounded-full text-4xl text-white font-bold"  onclick="calculate()">=</button>
+    </div>
+    </div>
+  </section>
+   
+
+
+
+
+
+
+
+
+    <script src="calculator.js"></script>
+</body>
+</html>
