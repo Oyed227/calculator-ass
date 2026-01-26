@@ -9,3 +9,8 @@ function calculate() {
 function deleteLastElement() {
     display.value = "";
 }
+
+function cancel() {
+  let  display = document.getElementById("display")
+  display.value = display.value.slice(0, -1);
+}
